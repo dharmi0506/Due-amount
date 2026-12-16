@@ -1,0 +1,5 @@
+def calculate_change(payment, price):
+    return (payment - price)
+
+result = calculate_change(4.00, 2.50)
+print(result)
